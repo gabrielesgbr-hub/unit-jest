@@ -7,6 +7,7 @@ module.exports = {
         '\\.[jt]sx?$': ['babel-jest', { configFile: path.join(__dirname, 'babel.config.js') }]
     },
     coverageProvider: 'v8',
+    coverageDirectory: '<rootDir>/unit-jest/coverage',
     moduleFileExtensions: ['js', 'jsx', 'json'],
     collectCoverageFrom: [
         '<rootDir>/unit-jest/src/**/*.js',
